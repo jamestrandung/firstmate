@@ -1,0 +1,3 @@
+ok - Claude Code 2.1.332 (Claude Code): --disallowedTools removes exactly the excluded tool's schema from the model request
+ok - Claude Code 2.1.332 (Claude Code): an inline --settings ENABLE_TOOL_SEARCH=true pin turns tool search back on under auto
+exit=0

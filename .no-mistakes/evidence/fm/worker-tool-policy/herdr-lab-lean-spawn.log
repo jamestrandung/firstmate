@@ -1,0 +1,88 @@
+=== config/crew-opt-in-tools ===
+# opt-in tools: a task gets one only when its dispatch names it
+mcp__claude-in-chrome
+mcp__meta-ads
+mcp__google-ads-ro
+Artifact
+claude.ai-connectors
+mcp__claude_ai_Higgsfield
+mcp__claude_ai_Gmail
+
+=== S3a: opt in to a tool the lean list does not name (expect refusal, nothing created) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+error: --opt-in-tools names 'mcp__not_listed', which config/crew-opt-in-tools does not list; an opt-in only restores a tool that file keeps from workers, so name one of its entries (mcp__claude-in-chrome,mcp__meta-ads,mcp__google-ads-ro,Artifact,claude.ai-connectors,mcp__claude_ai_Higgsfield,mcp__claude_ai_Gmail)
+exit=1
+0
+
+=== S3b: opt in to a hard exclusion (expect refusal) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+error: --opt-in-tools names 'mcp__google-ads-ro', which config/crew-exclude-tools hides from every worker; an opt-in never restores a hard exclusion
+exit=1
+
+=== S1: claude scout with --opt-in-tools mcp__meta-ads ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+error: refusing to pre-register Claude trust: '/private/tmp/fmlean.L3KeVA/slots/slot1' is a primary checkout, not an isolated worktree
+error: could not pre-register Claude workspace trust for /private/tmp/fmlean.L3KeVA/slots/slot1; refusing to launch a claude worker that would wedge on the trust dialog; inspect window fm-lab-lean-tools-27855-17429:w2:p2
+warning: herdr presentation cleanup could not verify the exact pane; refusing focus-unsafe pane close
+exit=1
+grep: /private/tmp/fmlean.L3KeVA/home/state/lean-claude.meta: No such file or directory
+--- brief Worker tools section ---
+# Worker tools
+This home keeps some extra tools out of its workers unless a task opts in to them.
+Opted in for this task: mcp__meta-ads.
+Not loaded for this task: mcp__claude-in-chrome, mcp__google-ads-ro, Artifact, claude.ai-connectors (automatic claude.ai connector loading), mcp__claude_ai_Higgsfield, mcp__claude_ai_Gmail.
+If the work needs a tool that is not loaded, report `blocked:` naming it instead of working around its absence.
+--- live claude process argv in the lab pane ---
+sed: /private/tmp/fmlean.L3KeVA/home/state/lean-claude.meta: No such file or directory
+pane=
+
+=== S2: claude scout opting in to one claude.ai connector (Higgsfield) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+error: refusing to pre-register Claude trust: '/private/tmp/fmlean.L3KeVA/slots/slot2' is a primary checkout, not an isolated worktree
+error: could not pre-register Claude workspace trust for /private/tmp/fmlean.L3KeVA/slots/slot2; refusing to launch a claude worker that would wedge on the trust dialog; inspect window fm-lab-lean-tools-27855-17429:w3:p2
+warning: herdr presentation cleanup could not verify the exact pane; refusing focus-unsafe pane close
+exit=1
+# Worker tools
+This home keeps some extra tools out of its workers unless a task opts in to them.
+Opted in for this task: mcp__claude_ai_Higgsfield.
+Not loaded for this task: mcp__claude-in-chrome, mcp__meta-ads, mcp__google-ads-ro, Artifact, mcp__claude_ai_Gmail.
+If the work needs a tool that is not loaded, report `blocked:` naming it instead of working around its absence.
+
+=== S3c: single connector opt-in with only claude.ai-connectors hiding the rest (expect refusal) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+error: --opt-in-tools names the claude.ai connector 'mcp__claude_ai_Higgsfield', but config/crew-opt-in-tools hides the account's other connectors only through claude.ai-connectors, so turning connector loading on for it would load every connector; list the account's connectors individually in config/crew-opt-in-tools (for example mcp__claude_ai_Higgsfield) alongside claude.ai-connectors
+exit=1
+
+=== S4: codex scout with the lean list present (expect notice + launch, not refusal) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+notice: config/crew-opt-in-tools is not applied to this codex launch: the codex runtime has no verified way to hide tools, so the worker starts with its usual tools
+spawned lean-codex harness=codex kind=scout window=fm-lab-lean-tools-27855-17429:w4:p2 worktree=/private/tmp/fmlean.L3KeVA/slots/slot3
+exit=0
+harness=codex
+herdr_pane_id=w4:p2
+
+=== S4b: codex with a non-empty crew-exclude-tools still refuses (unchanged guard) ===
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fmlean.L3KeVA/home
+error: config/crew-exclude-tools lists tools to hide, but the codex runtime cannot hide tools, so this launch is refused rather than running with them available; empty the file or launch a runtime that supports exclusion (claude, pi, pi-signed)
+exit=1
+
+=== teardown ===
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/pre-rebase: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/pre-applypatch: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/pre-auto-gc: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/pre-merge-commit: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/post-commit: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/sendemail-validate: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/applypatch-msg: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/prepare-commit-msg: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/post-checkout: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/post-applypatch: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/post-rewrite: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/commit-msg: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/pre-push: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/post-merge: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks/pre-commit: Permission denied
+rm: /private/tmp/fmlean.L3KeVA/home/state/lean-codex.git-hooks: Directory not empty
+rm: /private/tmp/fmlean.L3KeVA/home/state: Directory not empty
+rm: /private/tmp/fmlean.L3KeVA/home: Directory not empty
+rm: /private/tmp/fmlean.L3KeVA: Directory not empty
