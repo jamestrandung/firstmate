@@ -1,0 +1,70 @@
+workdir /tmp/fmlean.HtyUya
+=== spawn full
+warning: /tmp/fmlean.HtyUya/full/home/data/full/launch-brief.md records no ship branch; defaulting to legacy branch fm/full
+warning: /tmp/fmlean.HtyUya/full/home/data/full/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned full harness=claude kind=ship mode=no-mistakes yolo=off window=firstmate:fm-full worktree=/tmp/fmlean.HtyUya/full/wt
+spawn exit=0
+--- full argv (flags):
+/tmp/fmlean-drv/drive.sh: line 57: /tmp/fmlean.HtyUya/full/full.argv: No such file or directory
+--- full request tools (0) Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/fmlean.HtyUya/full/full.jsonl':
+
+=== spawn lean
+warning: /tmp/fmlean.HtyUya/lean/home/data/lean/launch-brief.md records no ship branch; defaulting to legacy branch fm/lean
+warning: /tmp/fmlean.HtyUya/lean/home/data/lean/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned lean harness=claude kind=ship mode=no-mistakes yolo=off window=firstmate:fm-lean worktree=/tmp/fmlean.HtyUya/lean/wt
+spawn exit=0
+--- lean argv (flags):
+/tmp/fmlean-drv/drive.sh: line 57: /tmp/fmlean.HtyUya/lean/lean.argv: No such file or directory
+--- lean request tools (0) Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/fmlean.HtyUya/lean/lean.jsonl':
+
+--- lean brief Worker tools section:
+# Worker tools
+This home keeps some extra tools out of its workers unless a task opts in to them.
+Opted in for this task: none.
+Not loaded for this task: Workflow, WebFetch, mcp__meta-ads, mcp__claude-in-chrome, claude.ai-connectors (automatic claude.ai connector loading), mcp__claude_ai_Higgsfield, mcp__claude_ai_Gmail.
+If the work needs a tool that is not loaded, report `blocked:` naming it instead of working around its absence.
+
+# Current no-mistakes intent contract
+=== spawn optin
+warning: /tmp/fmlean.HtyUya/optin/home/data/optin/launch-brief.md records no ship branch; defaulting to legacy branch fm/optin
+warning: /tmp/fmlean.HtyUya/optin/home/data/optin/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned optin harness=claude kind=ship mode=no-mistakes yolo=off window=firstmate:fm-optin worktree=/tmp/fmlean.HtyUya/optin/wt opt_in_tools=WebFetch,mcp__claude_ai_Higgsfield
+spawn exit=0
+--- optin argv (flags):
+/tmp/fmlean-drv/drive.sh: line 57: /tmp/fmlean.HtyUya/optin/optin.argv: No such file or directory
+--- optin request tools (0) Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/fmlean.HtyUya/optin/optin.jsonl':
+
+--- optin brief Worker tools section:
+# Worker tools
+This home keeps some extra tools out of its workers unless a task opts in to them.
+Opted in for this task: WebFetch, mcp__claude_ai_Higgsfield.
+Not loaded for this task: Workflow, mcp__meta-ads, mcp__claude-in-chrome, mcp__claude_ai_Gmail.
+If the work needs a tool that is not loaded, report `blocked:` naming it instead of working around its absence.
+
+# Current no-mistakes intent contract
+opt_in_tools=WebFetch,mcp__claude_ai_Higgsfield
+=== adversarial: opt-in to unlisted tool
+error: --opt-in-tools names 'mcp__google-ads-ro', which config/crew-opt-in-tools does not list; an opt-in only restores a tool that file keeps from workers, so name one of its entries (Workflow,WebFetch,mcp__meta-ads,mcp__claude-in-chrome,claude.ai-connectors,mcp__claude_ai_Higgsfield,mcp__claude_ai_Gmail)
+spawn exit=1
+(no task state created)
+(no launch emitted)
+=== adversarial: home-wide exception via no-file opt-in
+error: --opt-in-tools names 'WebFetch', which config/crew-opt-in-tools does not list; an opt-in only restores a tool that file keeps from workers, so name one of its entries
+spawn exit=1
+=== codex with lean list
+notice: config/crew-opt-in-tools is not applied to this codex launch: the codex runtime has no verified way to hide tools, so the worker starts with its usual tools
+warning: /tmp/fmlean.HtyUya/cdx/home/data/cdx/launch-brief.md records no ship branch; defaulting to legacy branch fm/cdx
+warning: /tmp/fmlean.HtyUya/cdx/home/data/cdx/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+spawned cdx harness=codex kind=ship mode=no-mistakes yolo=off window=firstmate:fm-cdx worktree=/tmp/fmlean.HtyUya/cdx/wt
+spawn exit=0
+codex launch: export COMPACT_ADVISER_DISABLE=1; export FM_TASK_INBOX='/private/tmp/fmlean.HtyUya/cdx/home/state/cdx.inbox'; '{run-worktree}/bin/fm-g
+=== env ENABLE_TOOL_SEARCH=false carried; worktree project settings auto beats user false
+/tmp/fmlean-drv/drive.sh: line 75: /tmp/fmlean.HtyUya/ts/envfalse.argv: No such file or directory
+envfalse settings: 
+envfalse request has ToolSearch: 0

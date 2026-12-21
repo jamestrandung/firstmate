@@ -1,0 +1,24 @@
+--- full argv (flags):
+--settings
+{"feedbackDrafts":"off","attribution":{"commit":"","pr":"","sessionUrl":false}}
+--- full request tools (12) #schema_bytes=32211:
+Agent Bash Edit ListAgents Read ReportFindings ScheduleWakeup Skill ToolSearch Workflow DeferredToolPlaceholder Write 
+--- lean argv (flags):
+--settings
+{"feedbackDrafts":"off","disableClaudeAiConnectors":true,"env":{"ENABLE_TOOL_SEARCH":"true"},"attribution":{"commit":"","pr":"","sessionUrl":false}}
+--disallowedTools
+Workflow,WebFetch,mcp__meta-ads,mcp__claude-in-chrome,mcp__claude_ai_Higgsfield,mcp__claude_ai_Gmail
+--- lean request tools (11) #schema_bytes=26346:
+Agent Bash Edit ListAgents Read ReportFindings ScheduleWakeup Skill ToolSearch DeferredToolPlaceholder Write 
+--- optin argv (flags):
+--settings
+{"feedbackDrafts":"off","env":{"ENABLE_TOOL_SEARCH":"true"},"attribution":{"commit":"","pr":"","sessionUrl":false}}
+--disallowedTools
+Workflow,mcp__meta-ads,mcp__claude-in-chrome,mcp__claude_ai_Gmail
+--- optin request tools (11) #schema_bytes=26346:
+Agent Bash Edit ListAgents Read ReportFindings ScheduleWakeup Skill ToolSearch DeferredToolPlaceholder Write 
+--- envfalse (launcher ENABLE_TOOL_SEARCH=false) settings: {"feedbackDrafts":"off","disableClaudeAiConnectors":true,"env":{"ENABLE_TOOL_SEARCH":"false"},"attribution":{"commit":"","pr":"","sessionUrl":false}}
+envfalse request has ToolSearch: 0; tool count 19
+full WebFetch-mentions=3 Workflow-mentions=3
+lean WebFetch-mentions=0 Workflow-mentions=0
+optin WebFetch-mentions=3 Workflow-mentions=0
