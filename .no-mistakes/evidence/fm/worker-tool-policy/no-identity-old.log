@@ -1,0 +1,20 @@
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: no email was given and auto-detection is disabled
+not ok - claude user-true-project-false: no connector notice expected (unexpected: 'disableClaudeAiConnectors')
+--- output ---
+warning: /private/var/folders/lm/9txcn64x1zl18nnlny6q19_h0000gn/T/fm-spawn-dispatch-profile.HIZlxV/lean-connector-disable-user-true-project-false/home/data/lean-connector-disable-user-true-project-false-y12/launch-brief.md records no ship branch; defaulting to legacy branch fm/lean-connector-disable-user-true-project-false-y12
+warning: /private/var/folders/lm/9txcn64x1zl18nnlny6q19_h0000gn/T/fm-spawn-dispatch-profile.HIZlxV/lean-connector-disable-user-true-project-false/home/data/lean-connector-disable-user-true-project-false-y12/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+notice: this task opts in to claude.ai connectors, but the worker's Claude settings set disableClaudeAiConnectors to true, which wins over the opt-in, so the worker starts without claude.ai connectors
+spawned lean-connector-disable-user-true-project-false-y12 harness=claude kind=ship mode=no-mistakes yolo=off window=firstmate:fm-lean-connector-disable-user-true-project-false-y12 worktree=/private/var/folders/lm/9txcn64x1zl18nnlny6q19_h0000gn/T/fm-spawn-dispatch-profile.HIZlxV/lean-connector-disable-user-true-project-false/wt opt_in_tools=mcp__claude_ai_Higgsfield
+exit=1
