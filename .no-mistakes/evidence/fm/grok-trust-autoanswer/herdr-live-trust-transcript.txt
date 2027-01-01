@@ -1,0 +1,12 @@
+# launched real grok grok 1.0.122 (6601fc1d2a9d) [stable] in /private/tmp/fmgt.TfX9QR/linked (herdr lab fm-lab-grok-trust-38683-16113)
+# poll 4: grok_pane_shows_trust_dialog=TRUE
+# training opt-in on same screen: no
+# busy footer: no
+# dialog prints primary path /private/tmp/fmgt.TfX9QR/primary
+# sent ONE Enter
+# poll 1 after Enter: dialog cleared
+# 1.5s later dialog still absent
+# training opt-in followed and received no key
+# trust store has primary entry [folders."/private/tmp/fmgt.TfX9QR/primary"]
+# linked worktree not recorded
+RESULT=PASS

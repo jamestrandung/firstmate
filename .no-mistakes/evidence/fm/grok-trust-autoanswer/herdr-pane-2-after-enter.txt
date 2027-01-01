@@ -1,0 +1,39 @@
+
+   l worktree /p/t/fmgt.TfX9QR/linked
+
+
+
+
+                                Hooks loaded with 1 error. See /hooks or grok inspect.
+
+   ╭───────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+   │                                                                                                               │
+   │  ⠀⠀⠀⠀⠀⠀⣀⣀⡀⠀⠀⠀⢀⠄   Grok Build  1.0.122                                                                         │
+   │  ⠀⠀⠀⣠⣾⠿⠛⠛⠛⠛⢀⡴⠁⠀                                                                                               │
+   │  ⠀⠀⣼⡟⠁⠀⠀⠀⢀⡴⠻⣿⡀⠀   The new Grok Build CLI is here!                                                             │
+   │  ⠀⠀⣿⡇⠀⠀⠀⠔⠁⠀⠀⣿⡇⠀   Run: grok update --channel unified                                                          │
+   │  ⠀⠀⢹⣷⠀⠀⠀⠀⠀⢀⣴⡿⠀⠀                                                                                               │
+   │  ⠀⢀⠞⠁⠠⢶⣶⣶⣶⠿⠋⠀⠀⠀   Resume session                                                                      ctrl+r  │
+   │  ⠐⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀   New worktree                                                                        ctrl+w  │
+   │                   Changelog                                                                                   │
+   │                   Quit                                                                                ctrl+q  │
+   │                                                                                                               │
+   ╰───────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+
+
+
+
+
+
+
+  Help improve Grok                                                                                [Opt out] [Opt in]
+  Off by default. Opt-in to allow SpaceXSI to retain coding data, e.g., prompts, traces, &
+  metrics, for training and debugging purposes. Change anytime via settings.
+  Read Terms and Privacy Policy.
+
+  ╭─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+  │ ❯                                                                                                               │
+  ╰────────────────────────────────────────────────────────────────────────────── Grok 4.7 (high) · always-approve ─╯
+
+                                                                                                             [stable]
