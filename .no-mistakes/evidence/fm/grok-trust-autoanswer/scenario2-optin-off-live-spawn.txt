@@ -1,0 +1,22 @@
+# Scenario: opt-in OFF (no config/grok-trust-autoanswer), fresh untrusted project, real grok 1.0.122
+## fm-spawn.sh output
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fm-lab.xXkiU2/home
+spawned grok-off-s2 harness=grok kind=scout window=primary:fm-grok-off-s2 worktree=/private/tmp/fm-lab.xXkiU2/th/.treehouse/proj2-9e2251/1/proj2
+rc=0
+## worker pane ~8s after spawn returned: dialog left for the supervisor, no key sent
+   detached worktree /p/t/f/t/.t/p/1/proj2
+                                                                         ⠀⠀⠀⠀⠀⠀⣀⣀⡀⠀⠀⠀⢀⠄
+                                                                         ⠀⠀⠀⣠⣾⠿⠛⠛⠛⠛⢀⡴⠁⠀
+                                                                         ⠀⠀⣼⡟⠁⠀⠀⠀⢀⡴⠻⣿⡀⠀
+                                                                         ⠀⠀⣿⡇⠀⠀⠀⠔⠁⠀⠀⣿⡇⠀
+                                                                         ⠀⠀⢹⣷⠀⠀⠀⠀⠀⢀⣴⡿⠀⠀
+                                                                         ⠀⢀⠞⠁⠠⢶⣶⣶⣶⠿⠋⠀⠀⠀
+                                                                         ⠐⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                          Do you trust the contents of this directory?
+                                                                /private/tmp/fm-lab.xXkiU2/proj2
+                                                    Grok Build may run or modify contents in this directory,
+                                                                     posing security risks.
+                                                                 Yes, proceed                 y
+                                                                 No, quit                     n
+                                                                                                                                  Grok Build  1.0.122 [stable]
+## trust-store entries for proj2: 0

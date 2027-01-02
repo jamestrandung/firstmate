@@ -1,0 +1,4 @@
+propagate rc=0
+after primary opts in, secondmate config/ holds: grok-trust-autoanswer
+propagate rc=0
+after primary clears it, secondmate still has it: no

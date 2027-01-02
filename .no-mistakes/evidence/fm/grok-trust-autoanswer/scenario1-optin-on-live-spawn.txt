@@ -1,0 +1,28 @@
+# Scenario: opt-in ON (config/grok-trust-autoanswer present), real grok grok 1.0.122 (6601fc1d2a9d) [stable], tmux 3.8 lab socket
+## fm-spawn.sh output
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/tmp/fm-lab.xXkiU2/home
+spawned grok-on-s1 harness=grok kind=scout window=primary:fm-grok-on-s1 worktree=/private/tmp/fm-lab.xXkiU2/th/.treehouse/proj-f23a41/1/proj
+rc=0
+## worker pane after spawn returned
+  detached worktree /p/t/f/t/.t/p/1/proj                                                                                              24k / 256k │ [Dashboard]
+     ❯ FIRSTMATE_OP: v1 launch-brief: # Current worker role contract                                                                                11:38 AM
+       You are a crewmate: an autonomous worker agent managed by firstmate.
+       This section establishes your current identity before every project or task instruction below and supersedes any conflicting role …
+     Hooks loaded with 1 error. See /hooks or grok inspect.
+     ◆ Thought for 1.1s
+     I'll check the steering inbox, then stop after one word.                                                                                       11:38 AM
+     ◆ Ran list steering inbox messages
+     Hello.                                                                                                                                         11:38 AM
+     Worked for 5.9s
+  Help improve Grok                                                                                                                         [Opt out] [Opt in]
+  Off by default. Opt-in to allow SpaceXSI to retain coding data, e.g., prompts, traces, & metrics, for training and debugging purposes.
+  Change anytime via settings.
+  Read Terms and Privacy Policy.
+  ╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+  │ ❯                                                                                                                                                        │
+  ╰─────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Grok 4.7 Fast (low) · always-approve ─╯
+  Shift+Tab:mode  │  Ctrl+x:shortcuts
+## ~/.grok/trusted_folders.toml entry Grok recorded (primary clone path, not the treehouse worktree)
+[folders."/private/tmp/fm-lab.xXkiU2/proj"]
+trusted = true
+decided_at = 1798864700
